@@ -1,3 +1,1 @@
-modelop
-modelop_sdk
 statsmodels
